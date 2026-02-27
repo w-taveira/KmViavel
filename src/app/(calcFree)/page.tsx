@@ -1,7 +1,9 @@
+import HeroSection from "@/components/heroSecton";
+
 export default function Home() {
   return (
-    <div>
-      <h1>Km Viavel</h1>
-    </div>
+    <main className="min-h-screen bg-background text-foreground">
+      <HeroSection />
+    </main>
   );
 }
