@@ -4,9 +4,11 @@ import { ReactNode } from "react";
 
 export default function FreeLayout({ children }: { children: ReactNode }) {
   return (
-    <div>
+    <div className="flex min-h-screen flex-col">
       <Header />
-      {children}
+      <main className="flex-1 pt-[80px] min-h-screen bg-background text-foreground">
+        {children}
+      </main>
       <Footer />
     </div>
   );

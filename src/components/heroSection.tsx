@@ -3,7 +3,7 @@ import StatCard from "./ui/statCard";
 
 export default function HeroSection() {
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pt-20">
+    <section className="relative flex min-h-screen items-center justify-center overflow-hidden px-6">
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.03]"
         style={{
