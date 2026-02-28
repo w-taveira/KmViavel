@@ -21,7 +21,7 @@ const premiumPlan: Plan = {
   name: "Premium",
   price: "R$ 14,90",
   period: "/mes",
-  description: "Controle total dos seus custos e maximize seu lucro",
+  description: "Controle total dos seus custos e maximize seu lucro.",
   features: [
     { text: "Tudo do plano Gratis", included: true },
     { text: "Relatorios mensais detalhados", included: true },
