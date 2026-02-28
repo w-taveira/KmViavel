@@ -9,7 +9,7 @@ export default function HeroSection() {
         style={{
           backgroundImage:
             "linear-gradient(oklch(0.72 0.17 163) 1px, transparent 1px), linear-gradient(90deg, oklch(0.72 0.17 163) 1px, transparent 1px)",
-          backgroundSize: "60px 60pxa",
+          backgroundSize: "60px 60px",
         }}
       />
       <div className="pointer-events-none absolute left-1/2 top-1/3 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/5 blur-[120px]" />

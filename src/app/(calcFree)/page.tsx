@@ -1,4 +1,5 @@
-import HeroSection from "@/components/heroSecton";
+import HeroSection from "@/components/heroSection";
+import PricingSection from "@/components/pricingSetion";
 import ProblemSection from "@/components/problemSection";
 
 export default function Home() {
@@ -6,6 +7,7 @@ export default function Home() {
     <main className="min-h-screen bg-background text-foreground">
       <HeroSection />
       <ProblemSection />
+      <PricingSection />
     </main>
   );
 }
