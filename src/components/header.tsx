@@ -1,5 +1,6 @@
 import { Car } from "lucide-react";
 import Link from "next/link";
+import { Button } from "./ui/button";
 
 export default function Header() {
   return (
@@ -27,9 +28,11 @@ export default function Header() {
           >
             <span>Planos</span>
           </Link>
-          <button className="h-8 rounded-md gap-1.5 px-3 bg-primary text-primary-foreground hover:bg-primary/80">
+          <Button 
+            size="sm"
+            className="bg-primary text-primary-foreground hover:bg-primary/90">
             Calcular agora
-          </button>
+          </Button>
         </nav>
       </div>
     </header>

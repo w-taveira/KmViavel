@@ -1,4 +1,5 @@
 import { ArrowRight, Check, X } from "lucide-react";
+import { Button } from "./button";
 
 interface Features {
   text: string;
@@ -69,8 +70,9 @@ export default function PlanCard({ plan }: { plan: Plan }) {
         ))}
       </ul>
 
-      <button
-        className={`flex items-center justify-center h-10 rounded-md px-6 w-full py-5 text-sm font-semibold ${
+      <Button
+        size="lg"
+        className={`w-full py-5 text-sm font-semibold ${
           plan.highlighted
             ? "bg-primary text-primary-foreground hover:bg-primary/90"
             : "border border-border bg-secondary text-foreground hover:bg-secondary/80"
@@ -78,7 +80,7 @@ export default function PlanCard({ plan }: { plan: Plan }) {
       >
         {plan.cta}
         <ArrowRight className="ml-2 h-4 w-4" />
-      </button>
+      </Button>
     </div>
   );
 }
