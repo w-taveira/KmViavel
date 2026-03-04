@@ -1,14 +1,52 @@
+"use client";
+
 import { BarChart3, Calculator, Car, Fuel, Wrench } from "lucide-react";
 import { Card, CardContent } from "./ui/card";
 import FormField from "./ui/formField";
 import Label from "./ui/label";
 import SectionCardHeader from "./sectionCardHeader";
 import { Button } from "./ui/button";
+import { FormValue } from "@/app/types/calculator";
 
-export default function CalculatorForm() {
+interface CalculatorFormProps {
+  onSubmitData: (data: FormValue) => void | Promise<void>;
+}
+
+export default function CalculatorForm({ onSubmitData }: CalculatorFormProps) {
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+
+    const formData = new FormData(e.currentTarget);
+
+    const data = {
+      kmPerMonth: String(formData.get("kmPerMonth") ?? ""),
+      profitTarget: String(formData.get("profitTarget") ?? ""),
+      taxType: String(formData.get("taxType") ?? ""),
+      fuelConsumptionPerLiter: String(
+        formData.get("fuelConsumptionPerLiter") ?? "",
+      ),
+      fuelPricePerLiter: String(formData.get("fuelPricePerLiter") ?? ""),
+      tireDurabilityKm: String(formData.get("tireDurabilityKm") ?? ""),
+      tireCost: String(formData.get("tireCost") ?? ""),
+      oilChangeIntervalKm: String(formData.get("oilChangeIntervalKm") ?? ""),
+      oilChangeCost: String(formData.get("oilChangeCost") ?? ""),
+      vehicleValue: String(formData.get("vehicleValue") ?? ""),
+      annualDepreciationRate: String(
+        formData.get("annualDepreciationRate") ?? "",
+      ),
+      fipeValue: String(formData.get("fipeValue") ?? ""),
+      ipvaRate: String(formData.get("ipvaRate") ?? ""),
+      insuranceAnnualCost: String(formData.get("insuranceAnnualCost") ?? ""),
+    };
+
+    console.log(data);
+
+    onSubmitData(data);
+  }
+
   return (
     <div className="flex flex-col gap-12">
-      <form className="flex flex-col gap-6">
+      <form className="flex flex-col gap-6" onSubmit={handleSubmit}>
         <Card>
           <SectionCardHeader
             icon={<BarChart3 className="h-4 w-4" />}

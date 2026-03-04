@@ -1,4 +1,4 @@
-import CalculatorForm from "@/components/calculatorForm";
+import CalculatorSection from "@/components/calculatorSection";
 
 export const metadata = {
   title: "Analise de Viabilidade do Veiculo | KmViavel",
@@ -19,7 +19,7 @@ export default function CalculatePage() {
         </p>
       </div>
 
-      <CalculatorForm />
+      <CalculatorSection />
     </section>
   );
 }
