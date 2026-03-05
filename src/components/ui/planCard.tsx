@@ -1,5 +1,6 @@
 import { ArrowRight, Check, X } from "lucide-react";
 import { Button } from "./button";
+import Link from "next/link";
 
 interface Features {
   text: string;
@@ -13,6 +14,7 @@ export interface Plan {
   description: string;
   features: Features[];
   cta: string;
+  href: string;
   highlighted: boolean;
 }
 
@@ -77,9 +79,12 @@ export default function PlanCard({ plan }: { plan: Plan }) {
             ? "bg-primary text-primary-foreground hover:bg-primary/90"
             : "border border-border bg-secondary text-foreground hover:bg-secondary/80"
         }`}
+        asChild
       >
-        {plan.cta}
-        <ArrowRight className="ml-2 h-4 w-4" />
+        <Link href={plan.href}>
+          {plan.cta}
+          <ArrowRight className="ml-2 h-4 w-4" />
+        </Link>
       </Button>
     </div>
   );

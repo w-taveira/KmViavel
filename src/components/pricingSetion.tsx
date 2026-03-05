@@ -14,6 +14,7 @@ const freePlan: Plan = {
     { text: "Comparativo entre veiculos", included: false },
   ],
   cta: "Calcular gratis",
+  href: "/basic/calculate",
   highlighted: false,
 };
 
@@ -31,6 +32,7 @@ const premiumPlan: Plan = {
     { text: "Suporte prioritario", included: true },
   ],
   cta: "Comecar Premium",
+  href: "",
   highlighted: true,
 };
 

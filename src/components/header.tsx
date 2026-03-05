@@ -28,10 +28,12 @@ export default function Header() {
           >
             <span>Planos</span>
           </Link>
-          <Button 
+          <Button
             size="sm"
-            className="bg-primary text-primary-foreground hover:bg-primary/90">
-            Calcular agora
+            className="bg-primary text-primary-foreground hover:bg-primary/90"
+            asChild
+          >
+            <Link href="/basic/calculate">Calcular agora</Link>
           </Button>
         </nav>
       </div>

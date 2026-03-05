@@ -1,5 +1,7 @@
 import { ArrowRight, Fuel, TrendingUp, Wrench } from "lucide-react";
 import StatCard from "./ui/statCard";
+import { Button } from "./ui/button";
+import Link from "next/link";
 
 export default function HeroSection() {
   return (
@@ -35,10 +37,14 @@ export default function HeroSection() {
         </p>
 
         <div className="mt-10 flex items-center justify-center gap-4">
-          <button className="flex items-center justify-between h-10 rounded-md px-6 bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-6 text-base font-semibold">
-            Caclular gratis
-            <ArrowRight className="ml-2 h-4 w-4" />
-          </button>
+          <Button
+            className="bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-6 text-base font-semibold"
+            asChild
+          >
+            <Link href="/basic/calculate">
+              Caclular gratis <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
           <span className="text-xs text-muted-foreground">
             Sem cadastro. Resultado instantaneo.
           </span>
